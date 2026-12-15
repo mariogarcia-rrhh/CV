@@ -1240,3 +1240,19 @@ track.innerHTML += track.innerHTML;
 }
 </style>
 
+<style id="mobile-experience-arrow-spacing">
+/* En móvil, reservar espacio real para el icono de cada responsabilidad. */
+@media screen and (max-width: 680px) {
+  #experiencia .exp-content p {
+    position: relative !important;
+    padding-left: 52px !important;
+    text-indent: 0 !important;
+  }
+  #experiencia .exp-content p::before {
+    left: 0 !important;
+    width: 38px !important;
+    text-align: left !important;
+  }
+}
+</style>
+
