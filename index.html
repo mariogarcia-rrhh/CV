@@ -1171,6 +1171,43 @@ track.innerHTML += track.innerHTML;
   #inicio .hero-photo{width:min(100%,520px)!important;max-width:520px!important;justify-self:center!important;aspect-ratio:3/2!important;grid-row:auto!important}
 }
 </style>
+
+
+<style id="v83-mobile-headline-fit">
+/* Ajuste tipográfico móvil: mantener palabras completas y evitar cortes dentro de ellas. */
+@media (max-width: 680px) {
+  #inicio .hero-copy h1 {
+    font-size: clamp(29px, 8vw, 48px) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.075em !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+  }
+  #inicio .hero-copy h1 span {
+    white-space: nowrap !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+  .contact h2 {
+    font-size: clamp(30px, 8.2vw, 49px) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.065em !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+  }
+  .evidence-close h3 {
+    font-size: clamp(30px, 8.1vw, 49px) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.065em !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+  }
+}
+</style>
+
 </body>
 </html>
 <style>/* v60: slightly faster logo carousel */
