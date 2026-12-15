@@ -1171,43 +1171,6 @@ track.innerHTML += track.innerHTML;
   #inicio .hero-photo{width:min(100%,520px)!important;max-width:520px!important;justify-self:center!important;aspect-ratio:3/2!important;grid-row:auto!important}
 }
 </style>
-
-
-<style id="v83-mobile-headline-fit">
-/* Ajuste tipográfico móvil: mantener palabras completas y evitar cortes dentro de ellas. */
-@media (max-width: 680px) {
-  #inicio .hero-copy h1 {
-    font-size: clamp(29px, 8vw, 48px) !important;
-    line-height: 1.02 !important;
-    letter-spacing: -.075em !important;
-    overflow-wrap: normal !important;
-    word-break: normal !important;
-    hyphens: none !important;
-  }
-  #inicio .hero-copy h1 span {
-    white-space: nowrap !important;
-    overflow-wrap: normal !important;
-    word-break: normal !important;
-  }
-  .contact h2 {
-    font-size: clamp(30px, 8.2vw, 49px) !important;
-    line-height: 1.02 !important;
-    letter-spacing: -.065em !important;
-    overflow-wrap: normal !important;
-    word-break: normal !important;
-    hyphens: none !important;
-  }
-  .evidence-close h3 {
-    font-size: clamp(30px, 8.1vw, 49px) !important;
-    line-height: 1.02 !important;
-    letter-spacing: -.065em !important;
-    overflow-wrap: normal !important;
-    word-break: normal !important;
-    hyphens: none !important;
-  }
-}
-</style>
-
 </body>
 </html>
 <style>/* v60: slightly faster logo carousel */
@@ -1224,21 +1187,56 @@ track.innerHTML += track.innerHTML;
 /* Integración orgánica del paisaje: el PNG incorpora transparencia progresiva en sus bordes. */
 #inicio .hero-photo{background:transparent!important;overflow:visible!important;}
 #inicio .hero-photo img{object-fit:contain!important;object-position:center center!important;border:0!important;border-radius:0!important;box-shadow:none!important;}
+</style>
 
+<style id="mobile-headline-fit-final">
+/* Solo titulares en móvil. El diseño de escritorio permanece intacto. */
+@media screen and (max-width: 680px) {
+  /* Portada: cada línea del titular cabe completa en el ancho disponible. */
+  #inicio .hero-copy h1 {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(27px, 7.6vw, 36px) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.065em !important;
+    overflow: visible !important;
+    overflow-wrap: normal !important;
+    word-break: keep-all !important;
+    hyphens: none !important;
+  }
+  #inicio .hero-copy h1 span {
+    display: block !important;
+    white-space: nowrap !important;
+    font-size: inherit !important;
+  }
 
-/* V82 — ajustes estrictamente móviles para Safari/iPhone; preserva el documento completo */
-@media (max-width: 680px) {
-  html, body { min-height: 100%; height: auto !important; overflow-y: auto !important; overflow-x: hidden !important; }
-  body { -webkit-overflow-scrolling: touch; }
-  main { display: block; }
-  #inicio .hero-copy { min-width: 0 !important; }
-  #inicio .hero-copy h1 { font-size: clamp(35px, 10.1vw, 58px) !important; letter-spacing: -.078em !important; line-height: .99 !important; overflow-wrap: anywhere !important; }
-  #inicio .hero-copy h1 span { white-space: normal !important; }
-  .contact h2 { font-size: clamp(42px, 10.5vw, 68px) !important; line-height: .98 !important; letter-spacing: -.065em !important; overflow-wrap: anywhere !important; max-width: 100% !important; }
-  .evidence-close h3 { font-size: clamp(42px, 10.5vw, 64px) !important; line-height: .98 !important; letter-spacing: -.065em !important; overflow-wrap: anywhere !important; max-width: 100% !important; }
-  .exp-content p { padding-left: 24px !important; }
-  .exp-content p:before { left: 0 !important; top: .08em !important; }
-  .contact-grid { min-width: 0 !important; }
-  .contact-item, .contact-item a { min-width: 0 !important; overflow-wrap: anywhere !important; word-break: break-word !important; }
+  /* Contacto: mantener «¿Hablamos?» en una sola línea. */
+  #contacto h2 {
+    width: 100% !important;
+    max-width: 100% !important;
+    white-space: nowrap !important;
+    font-size: clamp(29px, 8.3vw, 39px) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.065em !important;
+    overflow: visible !important;
+    overflow-wrap: normal !important;
+    word-break: keep-all !important;
+    hyphens: none !important;
+  }
+
+  /* Cierre de evidencias: reducir para que las palabras no se fragmenten
+     y el titular pueda resolverse en menos líneas. */
+  .evidence .evidence-close h3 {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(29px, 8.2vw, 38px) !important;
+    line-height: 1.06 !important;
+    letter-spacing: -0.06em !important;
+    overflow: visible !important;
+    overflow-wrap: normal !important;
+    word-break: keep-all !important;
+    hyphens: none !important;
+  }
 }
 </style>
+
